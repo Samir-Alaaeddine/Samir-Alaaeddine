@@ -1,8 +1,8 @@
-<img src="./assets/banner.svg" width="100%" alt="Samir Alaaeddine, Laravel developer heading into Application Security" />
+<img src="./assets/banner.svg" width="100%" alt="Hi, I'm Samir Alaaeddine. Laravel developer heading into Application Security" />
 
-I build web apps end to end, from the database to the server they run on, with security designed in from the start rather than added at the end. Third-year Business Computer student at Lebanese University.
+Hey, thanks for stopping by! 👋 I'm a third-year **Business Computer** student at Lebanese University who likes building things end to end: the database, the backend, the interface, and the server it all runs on. For me security isn't an afterthought; it's where I'm heading.
 
-### Featured work
+### 🚀 Featured work
 
 <table>
 <tr>
@@ -37,20 +37,17 @@ Full ordering flow, table reservations and an admin dashboard to run the restaur
 </tr>
 </table>
 
-### Stack
+### 🧰 Stack
 
 <img src="https://skillicons.dev/icons?i=php,laravel,mysql,tailwind,js,html,css,cs,cpp,git,linux,nginx,cloudflare&perline=13" alt="PHP, Laravel, MySQL, Tailwind, JavaScript, HTML, CSS, C#, C++, Git, Linux, Nginx, Cloudflare" />
 
-### Now
+### 🌱 Right now
 
-- Building a product for local businesses in Lebanon
-- Going deeper into web security, on the way to Application Security
+- 🔨 Building a product for local businesses in Lebanon (more soon 🤫)
+- 🛡️ Going deeper into web security, on the way to Application Security
+- 🌍 Speaking Arabic, French and English
 
-<br />
+### 📫 Say hi
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Samir-Alaaeddine/Samir-Alaaeddine/output/github-snake-dark.svg" />
-  <img alt="Contribution graph eaten by a snake" src="https://raw.githubusercontent.com/Samir-Alaaeddine/Samir-Alaaeddine/output/github-snake.svg" />
-</picture>
-
-<sub>[LinkedIn](https://linkedin.com/in/samir-alaaeddine) · [getplankton.app](https://getplankton.app) · Arabic · French · English</sub>
+<a href="https://linkedin.com/in/samir-alaaeddine"><img src="https://img.shields.io/badge/LinkedIn-Samir_Alaaeddine-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://getplankton.app"><img src="https://img.shields.io/badge/Live_project-getplankton.app-0f766e?style=for-the-badge" alt="getplankton.app" /></a>
