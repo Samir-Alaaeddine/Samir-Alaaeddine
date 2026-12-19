@@ -1,4 +1,4 @@
-<img src="./assets/banner.svg" width="100%" alt="Hi, I'm Samir Alaaeddine. Laravel developer heading into Application Security" />
+<img src="./assets/banner.svg?v=2" width="100%" alt="Hi, I'm Samir Alaaeddine. Laravel developer heading into Application Security" />
 
 Hey, thanks for stopping by! 👋 I'm a third-year **Business Computer** student at Lebanese University who likes building things end to end: the database, the backend, the interface, and the server it all runs on. For me security isn't an afterthought; it's where I'm heading.
 
