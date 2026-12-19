@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Samir Alaaeddine, Laravel developer heading into Application Security">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#0d2226"/>
+    </linearGradient>
+    <linearGradient id="line" x1="560" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0"/>
+      <stop offset="0.25" stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#99f6e4"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1e2b38"/>
+    </pattern>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="300" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="20" fill="url(#dots)" opacity="0.7"/>
+
+  <path d="M560 200 H760 L790 150 L820 245 L855 110 L885 200 H1000 L1020 178 L1040 200 H1200" fill="none" stroke="#14302f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="pulse" d="M560 200 H760 L790 150 L820 245 L855 110 L885 200 H1000 L1020 178 L1040 200 H1200" pathLength="1" fill="none" stroke="url(#line)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="1" stroke-dashoffset="1" filter="url(#glow)">
+    <animate attributeName="stroke-dashoffset" values="1;0;0;-1" keyTimes="0;0.55;0.8;1" dur="5s" repeatCount="indefinite"/>
+  </path>
+  <circle r="5" fill="#ccfbf1" filter="url(#glow)">
+    <animateMotion dur="5s" repeatCount="indefinite" keyPoints="0;1;1;1" keyTimes="0;0.55;0.8;1" calcMode="linear">
+      <mpath href="#pulse"/>
+    </animateMotion>
+    <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.55;0.7;1" dur="5s" repeatCount="indefinite"/>
+  </circle>
+
+  <text x="64" y="118" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#f1f5f9">Samir Alaaeddine</text>
+  <text x="66" y="160" font-family="Segoe UI, -apple-system, Helvetica, Arial, sans-serif" font-size="22" fill="#94a3b8">Laravel developer · heading into Application Security</text>
+
+  <rect x="64" y="188" width="252" height="34" rx="17" fill="#0f2a28" stroke="#134e4a"/>
+  <circle cx="86" cy="205" r="5" fill="#22c55e">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="100" y="210" font-family="Consolas, Menlo, monospace" font-size="15" fill="#5eead4">all systems operational</text>
+
+  <text x="66" y="264" font-family="Consolas, Menlo, monospace" font-size="15" fill="#64748b">Lebanon  ·  getplankton.app</text>
+</svg>
